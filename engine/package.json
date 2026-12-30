@@ -1,0 +1,2 @@
+{"name": "lifelike-3d-walk-app", "private": true, "type": "module",
+ "dependencies": {"three": "0.169.0", "esbuild": "0.24.0", "@sparticuz/chromium": "158.0.1", "puppeteer-core": "26.3.0"}}
